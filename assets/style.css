@@ -58,10 +58,11 @@ main
         font-weight: bold;
     }
 
-.logo {
-  width: clamp(120px, 40vw, 240px);
-  height: auto;
-  display: block;
-  margin: 0 auto 20px;
-  border-radius: 12px;
-}
+
+.results 
+    {
+        border: 1px solid #facc15;
+        border-radius: 16px;
+        padding: 12px;
+        margin-top: 20px;
+    }
