@@ -59,11 +59,9 @@ main
     }
 
 .logo {
-  width: clamp(80px, 25vw, 160px);
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  width: clamp(120px, 40vw, 240px);
+  height: auto;
   display: block;
   margin: 0 auto 20px;
-  background: #0f172a;
-  border-radius: 50%;
-}   
+  border-radius: 12px;
+}
