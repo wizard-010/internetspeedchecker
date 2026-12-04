@@ -1,0 +1,67 @@
+body 
+    {
+        background: #0f172a;
+        color: white;
+    }
+
+
+h1
+    {
+        font-size: 2rem;
+        color: #facc15;
+    }
+
+#startBtn
+    {
+        background: #facc15;
+        color: #0f172a;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+
+main 
+    {
+        max-width: 400px;
+        margin: 40px auto;
+        text-align: center;
+        background: #1e293b;
+        padding: 2rem;
+        border-radius: 20px;
+    }
+
+
+#pingResult
+    {
+        background: #1e3a5f;
+    }
+
+.result 
+    {
+        background: #0f172a;
+        padding: 12px;
+        border-radius: 10px;
+        margin: 10px 0;
+    }
+
+#pingResult 
+    {
+    background: #1e3a5f;
+    }
+
+.value 
+
+    {
+        color: #38bdf8;
+        font-weight: bold;
+    }
+
+.logo
+    {
+        width: auto;
+        margin-bottom: 20px;
+        background: #0f172a;
+        border-radius: 50%;
+    }      
